@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ post.title }}</title>
+</head>
+<body>
+    <a href="{% url 'home' %}">← Back to Home</a>
+    
+    {% if post %}
+        <h1>{{ post.title }}</h1>
+        <p><strong>Written by:</strong> {{ post.author }}</p>
+        <hr>
+        <p>{{ post.content }}</p>
+    {% else %}
+        <h1>Post Not Found!</h1>
+    {% endif %}
+
+</body>
+</html>
